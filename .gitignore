@@ -1,0 +1,7 @@
+# Claude Project Watcher local runtime files
+claude-project-watcher/.watcher_state.json
+claude-project-watcher/watcher.log
+
+# Python
+__pycache__/
+*.pyc

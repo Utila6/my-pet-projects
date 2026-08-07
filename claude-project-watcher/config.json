@@ -1,0 +1,25 @@
+{
+  "__comment_1": "REQUIRED: The folder to watch. On Windows, use double backslashes,",
+  "__comment_2": "e.g. \"C:\\\\Users\\\\YourName\\\\Downloads\\\\ClaudeInbox\".",
+  "watch_folder": "PASTE_YOUR_FOLDER_PATH_HERE",
+
+  "__comment_3": "REQUIRED: Open your Project in claude.ai and copy the browser address.",
+  "__comment_4": "It looks like https://claude.ai/project/<some-id>.",
+  "project_url": "PASTE_YOUR_CLAUDE_PROJECT_URL_HERE",
+
+  "__comment_5": "--- Everything below is optional; sensible defaults shown ---",
+
+  "max_size_mb": 30,
+  "recursive": false,
+  "open_browser": true,
+  "notify": true,
+  "poll_seconds": 3,
+  "settle_seconds": 4,
+  "browser_cooldown_seconds": 30,
+
+  "supported_extensions": [
+    "pdf", "doc", "docx", "txt", "md", "rtf", "csv", "tsv",
+    "html", "htm", "json", "xml", "xlsx", "pptx", "epub",
+    "png", "jpg", "jpeg", "gif", "webp"
+  ]
+}
